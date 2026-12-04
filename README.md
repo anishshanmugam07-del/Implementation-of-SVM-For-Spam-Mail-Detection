@@ -37,8 +37,8 @@ To write a program to implement the SVM For Spam Mail Detection.
 ## Program:
 
 # Program to implement SVM for Spam Mail Detection with Visualization
-# Developed by: ANISH S
-# Register number: 212224250003
+## Developed by: ANISH S
+## Register number: 212224250003
 
 ```
 # 1. Import Required Libraries
